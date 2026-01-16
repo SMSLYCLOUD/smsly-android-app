@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Message bubble icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,38h40c2.2,0 4,1.8 4,4v24c0,2.2 -1.8,4 -4,4h-28l-8,8v-8h-4c-2.2,0 -4,-1.8 -4,-4v-24c0,-2.2 1.8,-4 4,-4z"/>
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M40,50h28M40,58h20"
+        android:strokeWidth="3"
+        android:strokeColor="#3B82F6"
+        android:strokeLineCap="round"/>
+</vector>

@@ -311,7 +311,7 @@ fun InboxContent() {
                         }
                         Text(time, style = MaterialTheme.typography.labelSmall, color = TextMuted)
                     }
-                    HorizontalDivider(modifier = Modifier.padding(vertical = 4.dp))
+                    Divider(modifier = Modifier.padding(vertical = 4.dp))
                 }
             }
         }
@@ -389,7 +389,7 @@ fun AnalyticsContent() {
                 Spacer(modifier = Modifier.height(8.dp))
                 Text("98.2%", style = MaterialTheme.typography.displaySmall, fontWeight = FontWeight.Bold, color = Success)
                 Spacer(modifier = Modifier.height(8.dp))
-                LinearProgressIndicator(progress = { 0.982f }, modifier = Modifier.fillMaxWidth().height(8.dp).clip(RoundedCornerShape(4.dp)))
+                LinearProgressIndicator(progress = 0.982f, modifier = Modifier.fillMaxWidth().height(8.dp).clip(RoundedCornerShape(4.dp)))
             }
         }
     }
@@ -461,7 +461,7 @@ fun SettingsContent() {
                         }
                         Icon(Icons.Default.ChevronRight, contentDescription = null, tint = TextMuted)
                     }
-                    HorizontalDivider()
+                    Divider()
                 }
             }
         }

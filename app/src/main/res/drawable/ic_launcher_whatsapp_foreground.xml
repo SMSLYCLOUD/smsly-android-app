@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- WhatsApp style phone bubble -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30c-13.3,0 -24,10.7 -24,24c0,4.2 1.1,8.2 3,11.7l-3,12.3l12.6,-3c3.4,1.7 7.2,2.7 11.4,2.7c13.3,0 24,-10.7 24,-24s-10.7,-24 -24,-24z"/>
+    <path
+        android:fillColor="#22C55E"
+        android:pathData="M66,58c-1,2 -4,3 -6,3c-2,0 -6,-2 -10,-6s-6,-8 -6,-10c0,-2 1,-5 3,-6c1,-0.5 2,-0.5 3,0l2,4c0.5,1 0,2 -1,3c3,4 5,6 8,8c1,-1 2,-1.5 3,-1l4,2c0.5,1 0.5,2 0,3z"/>
+</vector>

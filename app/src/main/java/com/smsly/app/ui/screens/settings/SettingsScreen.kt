@@ -41,9 +41,9 @@ fun SettingsScreen(onNavigateBack: () -> Unit) {
                 Card(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(16.dp)) {
                     Column {
                         SettingsRow(icon = Icons.Default.Person, title = "Profile", subtitle = "Manage your account")
-                        HorizontalDivider()
+                        Divider()
                         SettingsRow(icon = Icons.Default.Key, title = "API Keys", subtitle = "Manage credentials")
-                        HorizontalDivider()
+                        Divider()
                         SettingsRow(icon = Icons.Default.Security, title = "Security", subtitle = "Password & 2FA")
                     }
                 }
@@ -62,7 +62,7 @@ fun SettingsScreen(onNavigateBack: () -> Unit) {
                             }
                             Switch(checked = darkMode, onCheckedChange = { darkMode = it })
                         }
-                        HorizontalDivider()
+                        Divider()
                         Row(modifier = Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
                             Icon(Icons.Default.Notifications, contentDescription = null, tint = Primary)
                             Spacer(modifier = Modifier.width(16.dp))
@@ -81,9 +81,9 @@ fun SettingsScreen(onNavigateBack: () -> Unit) {
                 Card(modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(16.dp)) {
                     Column {
                         SettingsRow(icon = Icons.Default.Help, title = "Help Center", subtitle = "FAQs and guides")
-                        HorizontalDivider()
+                        Divider()
                         SettingsRow(icon = Icons.Default.Email, title = "Contact Support", subtitle = "Get help from our team")
-                        HorizontalDivider()
+                        Divider()
                         SettingsRow(icon = Icons.Default.Info, title = "About", subtitle = "Version 1.0.0")
                     }
                 }
