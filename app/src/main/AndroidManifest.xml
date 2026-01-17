@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:name=".SMSLYApplication"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher_sms"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_sms"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SMSLYApp"
+        tools:targetApi="31">
+        
+        <!-- Main SMSLY App -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="SMSLY"
+            android:icon="@mipmap/ic_launcher_sms"
+            android:theme="@style/Theme.SMSLYApp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        
+        <!-- Product Activities - Each appears as separate app in SMSLY folder -->
+        
+        <!-- SMS App -->
+        <activity-alias
+            android:name=".SMSAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY SMS"
+            android:icon="@mipmap/ic_launcher_sms">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="sms" />
+        </activity-alias>
+        
+        <!-- WhatsApp App -->
+        <activity-alias
+            android:name=".WhatsAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY WhatsApp"
+            android:icon="@mipmap/ic_launcher_whatsapp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="whatsapp" />
+        </activity-alias>
+        
+        <!-- Email App -->
+        <activity-alias
+            android:name=".EmailAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Email"
+            android:icon="@mipmap/ic_launcher_email">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="email" />
+        </activity-alias>
+        
+        <!-- Voice App -->
+        <activity-alias
+            android:name=".VoiceAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Voice"
+            android:icon="@mipmap/ic_launcher_voice">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="voice" />
+        </activity-alias>
+        
+        <!-- Video App -->
+        <activity-alias
+            android:name=".VideoAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Video"
+            android:icon="@mipmap/ic_launcher_video">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="video" />
+        </activity-alias>
+        
+        <!-- Verification App -->
+        <activity-alias
+            android:name=".VerificationAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY OTP"
+            android:icon="@mipmap/ic_launcher_otp">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="verification" />
+        </activity-alias>
+        
+        <!-- Numbers App -->
+        <activity-alias
+            android:name=".NumbersAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Numbers"
+            android:icon="@mipmap/ic_launcher_numbers">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="numbers" />
+        </activity-alias>
+        
+        <!-- Automation App -->
+        <activity-alias
+            android:name=".AutomationAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Automation"
+            android:icon="@mipmap/ic_launcher_automation">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="automation" />
+        </activity-alias>
+        
+        <!-- AI App -->
+        <activity-alias
+            android:name=".AIAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY AI"
+            android:icon="@mipmap/ic_launcher_ai">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="ai" />
+        </activity-alias>
+        
+        <!-- Analytics App -->
+        <activity-alias
+            android:name=".AnalyticsAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Analytics"
+            android:icon="@mipmap/ic_launcher_analytics">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="analytics" />
+        </activity-alias>
+        
+        <!-- Payments App -->
+        <activity-alias
+            android:name=".PaymentsAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Payments"
+            android:icon="@mipmap/ic_launcher_payments">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="payments" />
+        </activity-alias>
+        
+        <!-- Invoices App -->
+        <activity-alias
+            android:name=".InvoicesAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Invoices"
+            android:icon="@mipmap/ic_launcher_invoices">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="invoices" />
+        </activity-alias>
+        
+        <!-- CRM App -->
+        <activity-alias
+            android:name=".CRMAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY CRM"
+            android:icon="@mipmap/ic_launcher_crm">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="crm" />
+        </activity-alias>
+        
+        <!-- Surveys App -->
+        <activity-alias
+            android:name=".SurveysAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Surveys"
+            android:icon="@mipmap/ic_launcher_surveys">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="surveys" />
+        </activity-alias>
+        
+        <!-- Live Chat App -->
+        <activity-alias
+            android:name=".LiveChatAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Chat"
+            android:icon="@mipmap/ic_launcher_chat">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="live-chat" />
+        </activity-alias>
+        
+        <!-- Marketing App -->
+        <activity-alias
+            android:name=".MarketingAppLauncher"
+            android:targetActivity=".products.ProductLauncherActivity"
+            android:exported="true"
+            android:label="SMSLY Marketing"
+            android:icon="@mipmap/ic_launcher_marketing">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <meta-data android:name="product_id" android:value="marketing" />
+        </activity-alias>
+        
+        <!-- Product Launcher Activity (target for all aliases) -->
+        <activity
+            android:name=".products.ProductLauncherActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SMSLYApp" />
+            
+    </application>
+
+</manifest>
